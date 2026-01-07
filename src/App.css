@@ -36,3 +36,25 @@
     transform: rotate(360deg);
   }
 }
+.Home{
+  background-color: #61dafb;
+}
+
+
+.pro{
+  background-color: #d1a3c6;
+}
+.ser{
+  background-color: #e2daad;
+}
+.cli{
+  background-color: #f2c9c9;
+}
+.green{
+  background-color: lightgreen;
+  color:#282c34;
+}
+.red{
+  background-color: lightcoral;
+  color:rgb(232, 212, 212);
+}
